@@ -270,7 +270,21 @@
     "model": "",
     "summary": ".",
     "link": "",
-    "name": "Van Dorn water sampler"
+    "name": "Van Dorn water sampler",
+    "media": [
+      {
+        "src": "Equipment/Van Dorn water sampler/image1.jpeg",
+        "type": "image",
+        "name": "image1.jpeg"
+      },
+      {
+        "src": "Equipment/Van Dorn water sampler/image2.jpeg",
+        "type": "image",
+        "name": "image2.jpeg"
+      }
+    ],
+    "photo": "Equipment/Van Dorn water sampler/image1.jpeg",
+    "media_type": "image"
   },
   {
     "model": "",
