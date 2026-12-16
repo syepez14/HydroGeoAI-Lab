@@ -198,6 +198,26 @@
     "model": "",
     "summary": ".",
     "link": "",
+    "name": "Foldable Landing Pad",
+    "media": [
+      {
+        "src": "Equipment/Foldable Landing Pad/image1.jpeg",
+        "type": "image",
+        "name": "image1.jpeg"
+      },
+      {
+        "src": "Equipment/Foldable Landing Pad/image2.jpeg",
+        "type": "image",
+        "name": "image2.jpeg"
+      }
+    ],
+    "photo": "Equipment/Foldable Landing Pad/image1.jpeg",
+    "media_type": "image"
+  },
+  {
+    "model": "",
+    "summary": ".",
+    "link": "",
     "name": "Garmin GPS receiver"
   },
   {
