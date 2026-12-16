@@ -72,7 +72,16 @@
     "model": "",
     "summary": ".",
     "link": "",
-    "name": "Black-and-white thermal calibration panels"
+    "name": "Black-and-white thermal calibration panels",
+    "media": [
+      {
+        "src": "Equipment/Black-and-white thermal calibration panels/image2.jpeg",
+        "type": "image",
+        "name": "image2.jpeg"
+      }
+    ],
+    "photo": "Equipment/Black-and-white thermal calibration panels/image2.jpeg",
+    "media_type": "image"
   },
   {
     "model": "",
