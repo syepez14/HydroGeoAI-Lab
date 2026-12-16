@@ -135,7 +135,21 @@
     "model": "",
     "summary": ".",
     "link": "",
-    "name": "FLIR thermal imaging camera"
+    "name": "FLIR thermal imaging camera",
+    "media": [
+      {
+        "src": "Equipment/FLIR thermal imaging camera/image1.jpeg",
+        "type": "image",
+        "name": "image1.jpeg"
+      },
+      {
+        "src": "Equipment/FLIR thermal imaging camera/image2.jpeg",
+        "type": "image",
+        "name": "image2.jpeg"
+      }
+    ],
+    "photo": "Equipment/FLIR thermal imaging camera/image1.jpeg",
+    "media_type": "image"
   },
   {
     "model": "",
