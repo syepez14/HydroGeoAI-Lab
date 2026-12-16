@@ -87,7 +87,21 @@
     "model": "",
     "summary": ".",
     "link": "",
-    "name": "DJI Matrice 4 Enterprise with D-RTK 3"
+    "name": "DJI Matrice 4 Enterprise with D-RTK 3",
+    "media": [
+      {
+        "src": "Equipment/DJI Matrice 4 Enterprise with D-RTK 3/image1.jpeg",
+        "type": "image",
+        "name": "image1.jpeg"
+      },
+      {
+        "src": "Equipment/DJI Matrice 4 Enterprise with D-RTK 3/image2.jpeg",
+        "type": "image",
+        "name": "image2.jpeg"
+      }
+    ],
+    "photo": "Equipment/DJI Matrice 4 Enterprise with D-RTK 3/image1.jpeg",
+    "media_type": "image"
   },
   {
     "model": "",
