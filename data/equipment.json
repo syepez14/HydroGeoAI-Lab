@@ -119,7 +119,16 @@
     "model": "",
     "summary": ".",
     "link": "",
-    "name": "DJI Matrice 210 RTK drone"
+    "name": "DJI Matrice 210 RTK drone",
+    "media": [
+      {
+        "src": "Equipment/DJI Matrice 210 RTK drone/image1.jpeg",
+        "type": "image",
+        "name": "image1.jpeg"
+      }
+    ],
+    "photo": "Equipment/DJI Matrice 210 RTK drone/image1.jpeg",
+    "media_type": "image"
   },
   {
     "model": "",
