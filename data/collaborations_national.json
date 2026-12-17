@@ -1,5 +1,22 @@
 [
   {
+    "organization": "Universidad Católica del Maule",
+    "country": "Chile",
+    "summary": "I hold a degree in Forestry Engineering from the University of Córdoba (Spain) and a PhD in Plant Production Sciences from the University of Pisa (Italy). I am currently a researcher at the Center for Research and Advanced Studies of Maule (CIEAM), Catholic University of Maule (Chile). My research focuses on biomass production for energy purposes and the application of geomatics, remote sensing, drones, and spatial models for forest management and the study of native forests.",
+    "website": "https://www.ucm.cl/ciencia-e-investigacion/comunidad-creacion-y-desarrollo/centros-de-investigacion/cieam/antonio-cabrera-ariza/",
+    "linkedin": "",
+    "name": "Antonio María Cabrera Ariza",
+    "media": [
+      {
+        "src": "Collaborations/National/Antonio María Cabrera Ariza/image.jpeg",
+        "type": "image",
+        "name": "image.jpeg"
+      }
+    ],
+    "photo": "Collaborations/National/Antonio María Cabrera Ariza/image.jpeg",
+    "media_type": "image"
+  },
+  {
     "organization": "Universidad de Concepción",
     "country": "Chile",
     "summary": "Fluvial geomorphology, river system dynamics, sediment transport, and channel evolution. Her research focuses on the dynamics of fluvial systems and channel responses to changes in sediment supply, integrating geomorphological processes with territorial transformations.",
