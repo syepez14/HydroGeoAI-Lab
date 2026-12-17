@@ -1,0 +1,5 @@
+Organization: Universidad Católica del Maule
+Country: Chile
+Summary: I hold a degree in Forestry Engineering from the University of Córdoba (Spain) and a PhD in Plant Production Sciences from the University of Pisa (Italy). I am currently a researcher at the Center for Research and Advanced Studies of Maule (CIEAM), Catholic University of Maule (Chile). My research focuses on biomass production for energy purposes and the application of geomatics, remote sensing, drones, and spatial models for forest management and the study of native forests.
+Website:https://www.ucm.cl/ciencia-e-investigacion/comunidad-creacion-y-desarrollo/centros-de-investigacion/cieam/antonio-cabrera-ariza/
+LinkedIn:
